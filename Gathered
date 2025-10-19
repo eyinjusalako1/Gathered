@@ -1,0 +1,17 @@
+# Navigate to your project (if not already there)
+cd C:\Users\user\gourd
+
+# Initialize Git repository
+git init
+
+# Add all files to Git
+git add .
+
+# Create your first commit
+git commit -m "Initial commit: Church event management app"
+
+# Connect to your GitHub repository (replace YOUR_USERNAME with your actual GitHub username)
+git remote add origin https://github.com/YOUR_USERNAME/gourd.git
+
+# Push to GitHub
+git push -u origin main
